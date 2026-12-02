@@ -1,10 +1,29 @@
-total = 0
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+e = int(input())
 
-for _ in range(5):
-    s = int(input())
-    if s >= 40:
-        total += s
-    else:
-        total += 40
+if a >= 40:
+    a = a
+else:
+    a = 40
+if b >= 40:
+    b = b
+else:
+    b = 40
+if c >= 40:
+    c = c
+else:
+    c = 40
+if d >= 40:
+    d = d
+else:
+    d = 40
+if e >= 40:
+    e = e
+else:
+    e = 40
 
-print(total//5)
+print(int((a+b+c+d+e)/5))
+
